@@ -14,6 +14,6 @@ npx expo start
 
 Escaneie o QR Code no Expo Go (Android) ou na câmera do iPhone. Se houver problema de conexão, use `npx expo start --tunnel`. Para alinhar dependências, use `npx expo install --fix`.
 
-O projeto é destinado a Android e iOS; react-native-maps não oferece suporte web. Não é necessária chave de mapas para testes no Expo Go. Builds próprios Android exigem configuração da chave do Google Maps, conforme a [documentação Expo](https://docs.expo.dev/versions/v58.0.0/sdk/map-view/).
+O projeto suporta Android e iOS com react-native-maps e navegador com Leaflet/OpenStreetMap. Para abrir no navegador, execute `npx expo start --web` (ou pressione `w` no terminal do Expo). Para gerar uma versão web estática, use `npx expo export --platform web`. Não é necessária chave de mapas para testes no Expo Go. Builds próprios Android exigem configuração da chave do Google Maps, conforme a [documentação Expo](https://docs.expo.dev/versions/v58.0.0/sdk/map-view/).
 
 As datas e coordenadas foram preservadas do código fornecido, sem validação do calendário oficial.
