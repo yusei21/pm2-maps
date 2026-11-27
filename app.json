@@ -1,17 +1,13 @@
 {
   "expo": {
-    "name": "PM2 Maps — F1 2026",
+    "name": "Meus Lugares",
     "slug": "pm2-maps",
     "version": "1.0.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "dark",
+    "userInterfaceStyle": "light",
     "platforms": [
       "android",
-      "ios",
-      "web"
-    ],
-    "web": {
-      "bundler": "metro"
-    }
+      "ios"
+    ]
   }
 }

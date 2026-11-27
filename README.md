@@ -1,19 +1,19 @@
-# PM2 Maps — F1 2026
+# Meus Lugares
 
-Aplicativo React Native com Expo e mapa interativo de 22 circuitos. Abre em Interlagos e permite selecionar uma pista pelo marcador ou pela lista horizontal.
+Aplicativo do tutorial de integração de mapas com React Native, usando Expo SDK 58.
 
 ## Executar
 
-Requisitos: Node.js 22.13 ou superior, Git e Expo Go compatível com SDK 58.
+Com Node.js 22.13 ou superior e Expo Go compatível:
 
 ```sh
 npm install
-npx expo install --check
+npx expo install react-native-maps expo-location react-native-safe-area-context
 npx expo start
 ```
 
-Escaneie o QR Code no Expo Go (Android) ou na câmera do iPhone. Se houver problema de conexão, use `npx expo start --tunnel`. Para alinhar dependências, use `npx expo install --fix`.
+Escaneie o QR Code no celular. Se necessário, use `npx expo start --tunnel`.
 
-O projeto suporta Android e iOS com react-native-maps e navegador com Leaflet/OpenStreetMap. Para abrir no navegador, execute `npx expo start --web` (ou pressione `w` no terminal do Expo). Para gerar uma versão web estática, use `npx expo export --platform web`. Não é necessária chave de mapas para testes no Expo Go. Builds próprios Android exigem configuração da chave do Google Maps, conforme a [documentação Expo](https://docs.expo.dev/versions/v58.0.0/sdk/map-view/).
+O mapa abre no centro histórico de São Luís com três marcadores. Segure o mapa para adicionar lugares, arraste os pinos, toque no balão para detalhes e use os botões para localização e tipo de mapa. A linha liga os lugares e o círculo de 300 m aparece após obter a localização.
 
-As datas e coordenadas foram preservadas do código fornecido, sem validação do calendário oficial.
+Projeto nativo Android/iOS; não inclui suporte web. Builds próprios Android exigem configuração da chave do Google Maps; não publique a chave no GitHub.
