@@ -45,7 +45,3 @@ pm2-maps/
 ├── package.json  # Dependências e scripts
 └── README.md     # Documentação
 ```
-
-## Dados das unidades
-
-Os registros iniciais são exemplos de busca por nome. As coordenadas são obtidas por geocodificação quando disponível e precisam ser verificadas. Telefones e horários específicos não foram cadastrados.
