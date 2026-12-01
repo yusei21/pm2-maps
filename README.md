@@ -1,15 +1,51 @@
 # Delegacia Fácil — SLZ
 
-Mapa de unidades policiais em São Luís, usando React Native, Expo e react-native-maps.
+Aplicativo mobile para localizar unidades policiais em São Luís, Maranhão, desenvolvido com React Native e Expo.
 
-## Executar
+## Funcionalidades
 
-```sh
+- Mapa interativo com marcadores por categoria.
+- Pesquisa e filtros de unidades policiais.
+- Localização atual mediante autorização.
+- Distância estimada em linha reta.
+- Visualização normal e por satélite.
+- Abertura da unidade no Google Maps.
+- Contato de emergência pelo número 190.
+
+## Tecnologias
+
+| Tecnologia | Finalidade |
+| --- | --- |
+| React Native | Interface mobile |
+| Expo | Ambiente de desenvolvimento |
+| react-native-maps | Mapa e marcadores |
+| expo-location | Localização e geocodificação |
+
+## Instalação
+
+Pré-requisitos: Node.js, npm e Expo Go compatível com o SDK do projeto.
+
+```bash
+git clone https://github.com/yusei21/pm2-maps.git
+cd pm2-maps
 npm install
 npx expo install --fix
 npx expo start
 ```
-Abra no Expo Go. Autorize a localização para ordenar as unidades por distância em linha reta. Use os filtros e toque nos marcadores para abrir os detalhes. O botão de rota abre o serviço de mapas externo.
 
-## Dados
-Os registros iniciais são exemplos de busca por nome; as coordenadas são obtidas via geocodificação quando disponível. Confira os resultados e os dados de atendimento antes de utilizar. Não há horários ou telefones de unidades inventados.
+Escaneie o QR Code com o Expo Go e autorize a localização quando solicitado.
+
+## Estrutura
+
+```text
+pm2-maps/
+├── App.js        # Interface, mapa e lógica da aplicação
+├── app.json      # Configurações do Expo
+├── index.js      # Ponto de entrada
+├── package.json  # Dependências e scripts
+└── README.md     # Documentação
+```
+
+## Dados das unidades
+
+Os registros iniciais são exemplos de busca por nome. As coordenadas são obtidas por geocodificação quando disponível e precisam ser verificadas. Telefones e horários específicos não foram cadastrados.
