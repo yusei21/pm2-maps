@@ -1,47 +1,44 @@
 # Delegacia Fácil — SLZ
 
-Aplicativo mobile para localizar unidades policiais em São Luís, Maranhão, desenvolvido com React Native e Expo.
+Aplicativo de integração de mapas com React Native e Expo.
 
 ## Funcionalidades
 
-- Mapa interativo com marcadores por categoria.
-- Pesquisa e filtros de unidades policiais.
-- Localização atual mediante autorização.
-- Distância estimada em linha reta.
-- Visualização normal e por satélite.
-- Abertura da unidade no Google Maps.
-- Contato de emergência pelo número 190.
+- Mapa interativo de São Luís.
+- Cinco marcadores com nomes e endereços.
+- Localização do usuário mediante permissão.
+- Centralização do mapa na posição atual.
 
-## Tecnologias
-
-| Tecnologia | Finalidade |
-| --- | --- |
-| React Native | Interface mobile |
-| Expo | Ambiente de desenvolvimento |
-| react-native-maps | Mapa e marcadores |
-| expo-location | Localização e geocodificação |
-
-## Instalação
-
-Pré-requisitos: Node.js, npm e Expo Go compatível com o SDK do projeto.
+## Executar
 
 ```bash
-git clone https://github.com/yusei21/pm2-maps.git
-cd pm2-maps
 npm install
 npx expo install --fix
 npx expo start
 ```
 
-Escaneie o QR Code com o Expo Go e autorize a localização quando solicitado.
+Abra o projeto no Expo Go compatível com o SDK.
 
 ## Estrutura
 
 ```text
-pm2-maps/
-├── App.js        # Interface, mapa e lógica da aplicação
-├── app.json      # Configurações do Expo
-├── index.js      # Ponto de entrada
-├── package.json  # Dependências e scripts
-└── README.md     # Documentação
+App.js         # Tela, mapa e localização
+delegacias.js  # Dados fixos dos marcadores
+app.json       # Configuração do Expo
+index.js       # Ponto de entrada
+package.json   # Dependências
 ```
+
+## Conceitos demonstrados
+
+- MapView e initialRegion: exibição e região inicial do mapa.
+- Marker, coordinate, title e description: pontos e informações.
+- expo-location: permissão e posição do dispositivo.
+- useRef e animateToRegion: controle da câmera.
+
+## Fontes dos dados
+
+- [Polícia Civil do Maranhão — delegacias na capital](https://www.policiacivil.ma.gov.br/delegacias/delegacias-na-capital-2025/): endereços.
+- [Correctional Atlas](https://correctionalatlas.com/pt/brasil/maranhao/sao-luis/): coordenadas aproximadas, a conferir em campo.
+
+Os dados ficam no arquivo delegacias.js. Não há backend nem geocodificação em tempo de execução.
