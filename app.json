@@ -1,13 +1,19 @@
 {
   "expo": {
-    "name": "Meus Lugares",
-    "slug": "pm2-maps",
+    "name": "Delegacia Fácil",
+    "slug": "delegacia-facil",
     "version": "1.0.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "light",
-    "platforms": [
-      "android",
-      "ios"
-    ]
+    "ios": {
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Sua localização ajuda a encontrar unidades próximas."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    }
   }
 }
