@@ -109,17 +109,23 @@ function Mapa() {
           />
         )}
       </MapView>
-      <View style={styles.barra}>
-        <TouchableOpacity style={styles.botao} onPress={irParaMinhaLocalizacao}>
-          <Text style={styles.botaoTexto}>Minha localização</Text>
-        </TouchableOpacity>
-        <TouchableOpacity style={styles.botao} onPress={trocarTipoMapa}>
-          <Text style={styles.botaoTexto}>Mapa: {tipoMapa}</Text>
-        </TouchableOpacity>
+      <View style={styles.painel}>
+        <Text style={styles.titulo}>Meus Lugares</Text>
+        <View style={styles.barra}>
+          <TouchableOpacity style={styles.botao} onPress={irParaMinhaLocalizacao}>
+            <Text style={styles.botaoTexto}>Minha localização</Text>
+          </TouchableOpacity>
+          <TouchableOpacity style={[styles.botao, styles.botaoSecundario]} onPress={trocarTipoMapa}>
+            <Text style={styles.textoSecundario}>Mapa: {tipoMapa}</Text>
+          </TouchableOpacity>
+        </View>
+        <Text style={styles.ajuda}>Pressione e segure o mapa para adicionar um marcador.</Text>
+        <Text style={styles.ajuda}>Pressione e segure o marcador para movê-lo.</Text>
+        <View style={styles.contador}>
+          <Text style={styles.contadorLabel}>Marcadores</Text>
+          <Text style={styles.contadorValor}>{lugares.length}</Text>
+        </View>
       </View>
-      <Text style={styles.ajuda}>
-        Segure o dedo no mapa para adicionar um lugar. {lugares.length} lugares no mapa.
-      </Text>
     </SafeAreaView>
   );
 }
@@ -133,13 +139,27 @@ export default function App() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#fff' },
+  container: { flex: 1, backgroundColor: '#101010' },
   mapa: { flex: 1 },
   balao: { width: 180, padding: 4 },
   balaoTitulo: { fontWeight: 'bold', fontSize: 15 },
   balaoDica: { color: '#1565c0', marginTop: 4, fontSize: 12 },
-  barra: { flexDirection: 'row', justifyContent: 'space-around', paddingVertical: 10 },
-  botao: { backgroundColor: '#1565c0', paddingVertical: 10, paddingHorizontal: 16, borderRadius: 8 },
-  botaoTexto: { color: '#fff', fontWeight: '600' },
-  ajuda: { textAlign: 'center', color: '#555', paddingBottom: 8, fontSize: 12 },
+  painel: { backgroundColor: '#101010', paddingHorizontal: 16, paddingVertical: 14 },
+  titulo: { color: '#F5F5F5', fontSize: 20, fontWeight: '600', marginBottom: 12 },
+  barra: { flexDirection: 'row', gap: 10, marginBottom: 12 },
+  botao: {
+    flex: 1, backgroundColor: '#22C55E', minHeight: 48,
+    paddingVertical: 10, paddingHorizontal: 8, borderRadius: 8,
+    alignItems: 'center', justifyContent: 'center',
+  },
+  botaoTexto: { color: '#101010', fontSize: 14, fontWeight: '600', textAlign: 'center' },
+  botaoSecundario: { backgroundColor: '#1C1C1C', borderWidth: 1, borderColor: '#353535' },
+  textoSecundario: { color: '#F5F5F5', fontSize: 14, fontWeight: '600', textAlign: 'center' },
+  ajuda: { color: '#A3A3A3', fontSize: 12, lineHeight: 18, marginBottom: 4 },
+  contador: {
+    flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between',
+    borderTopWidth: 1, borderTopColor: '#292929', marginTop: 8, paddingTop: 10,
+  },
+  contadorLabel: { color: '#D4D4D4', fontSize: 14 },
+  contadorValor: { color: '#22C55E', fontSize: 22, fontWeight: '600' },
 });
