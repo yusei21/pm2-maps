@@ -7,7 +7,12 @@
     "userInterfaceStyle": "light",
     "platforms": [
       "android",
-      "ios"
-    ]
+      "ios",
+      "web"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
   }
 }

@@ -7,7 +7,8 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "check": "expo install --check"
+    "check": "expo install --check",
+    "web": "expo start --web"
   },
   "dependencies": {
     "expo": "~58.0.0",
@@ -15,6 +16,10 @@
     "react-native": "~0.88.0",
     "react-native-maps": "1.29.11",
     "react-native-safe-area-context": "~5.11.1",
-    "expo-location": "*"
+    "expo-location": "*",
+    "react-dom": "19.3.0",
+    "react-native-web": "~0.21.4",
+    "@expo/metro-runtime": "~58.0.15",
+    "leaflet": "^1.9.4"
   }
 }
